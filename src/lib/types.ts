@@ -1,0 +1,4 @@
+export interface Trip { TripID:string; Destination:string; State:string; StartingLocation:string; PackagePricePerPersonINR:number|string; DurationDays:number|string; Transport:string; Accommodation:string; FoodDetails:string; MainImageURL:string; Itinerary:string; Inclusions:string; Exclusions:string; AvailableDates:string; AvailableSeats:number|string; PackageStatus:string }
+export interface Booking { BookingID:string; CustomerName:string; Email:string; Phone:string; TripID:string; Destination:string; StartingLocation:string; TravelDate:string; NumberOfTravellers:number|string; BudgetPerPersonINR:number|string; TotalAmountINR:number|string; SpecialRequests:string; BookingStatus:string; BookingDate:string }
+export const money=(n:number|string)=>`₹${Number(n||0).toLocaleString('en-IN')}`;
+export const items=(s:string)=>String(s||'').split(/\n|\||;/).map(x=>x.trim()).filter(Boolean);
